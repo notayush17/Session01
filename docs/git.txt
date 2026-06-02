@@ -18,3 +18,9 @@ GitHub:
 - A cloud-based platform that hosts Git repositories.
 - Used for collaboration and remote storage.
 - Requires internet access for online features.
+
+Three git commands learned
+
+git init
+git status
+git add .
