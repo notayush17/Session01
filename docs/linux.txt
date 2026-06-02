@@ -1,0 +1,16 @@
+What is Linux
+Linux is a free and open-source operating system based on the Unix architecture. It is widely used in servers, cloud computing, embedded systems, and software development because of its stability, security, and flexibility.
+
+Three Commands Learned
+
+1. mkdir
+   Creates a new directory or folder.
+   Example: mkdir docs
+
+2. ls
+   Lists the files and directories in the current location.
+   Example: ls
+
+3. touch
+   Creates a new empty file.
+   Example: touch notes.txt

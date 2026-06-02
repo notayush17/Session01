@@ -1,0 +1,20 @@
+What is Git
+Git is a distributed version control system used to track changes in source code and other files. It helps developers manage different versions of a project and collaborate efficiently.
+
+Why Git is Useful
+1. Tracks every change made to files.
+2. Allows multiple developers to work on the same project.
+3. Makes it easy to restore previous versions.
+4. Supports branching and merging for safe development.
+
+Difference between Git and GitHub
+
+Git:
+- A version control tool installed on a computer.
+- Used to track and manage code changes locally.
+- Works without an internet connection.
+
+GitHub:
+- A cloud-based platform that hosts Git repositories.
+- Used for collaboration and remote storage.
+- Requires internet access for online features.
